@@ -2,8 +2,12 @@
 
 ## CREATE DATABASE
 
-Syntax:
+Sintaxe:
 
 `CREATE DATABASE databasename;`
+
+Exemplo:
+
+`CREATE DATABASE testDB;`
 
 
