@@ -1,1 +1,1 @@
-# Comandos básicos em SQL
+# Comandos básico SQL
