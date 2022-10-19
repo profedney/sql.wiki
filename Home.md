@@ -4,10 +4,10 @@
 
 Sintaxe:
 
-`CREATE DATABASE databasename;`
+`CREATE DATABASE nomebancodados;`
 
 Exemplo:
 
-`CREATE DATABASE testDB;`
+`CREATE DATABASE exemplobancodados;`
 
 
