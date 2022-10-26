@@ -54,11 +54,13 @@ Descrição: O comando adiciona dados em uma tabela
 
 Sintaxe: 
 
-`INSERT INTO Customers (CustomerName, City, Country) VALUES ('Cardinal', 'Stavanger', 'Norway');`
+`INSERT INTO Customers (CustomerName, City, Country) 
+VALUES ('Cardinal', 'Stavanger', 'Norway');`
 
 Exemplo: 
 
-`INSERT INTO contatos (nome, telefone, email) VALUES ('Gerson Com Gê', '11 94594-5478', 'Gersondelas@gmail');`
+`INSERT INTO contatos (nome, telefone, email) 
+VALUES ('Gerson Com Gê', '11 94594-5478', 'Gersondelas@gmail');`
 
 ## SELECT FROM
 
@@ -66,7 +68,7 @@ Descrição: comando usado para exibir (fazer uma consulta) aos registros de uma
 
 Sintaxe: 
 
-`SELECT * FROM table_name;`
+`SELECT * FROM nome_da_tabela;`
 
 Exemplo: 
 
@@ -78,10 +80,12 @@ Descrição: O comando ORDER BY serve para organizar os dados de uma consulta fe
 
 Sintaxe: 
 
-`SELECT column1, column2, ... FROM table_name ORDER BY column1, column2, ... ASC|DESC;`
+`SELECT column1, column2, ... FROM table_name 
+ORDER BY column1, column2, ... ASC|DESC;`
 
 Exemplo: 
 
-`SELECT nome, telefone, ... FROM contatos ORDER BY nome, telefone, ... ASC|DESC;`
+`SELECT * FROM contatos; 
+ORDER BY nome;`
 
 
