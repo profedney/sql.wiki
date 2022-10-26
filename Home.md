@@ -26,23 +26,62 @@ Exemplo:
 
 ## CREATE TABLE
 
-Descrição 
-Sintaxe: CREATE TABLE Persons ( PersonID int, LastName varchar(255), FirstName varchar(255), Address varchar(255), City varchar(255) );
+Descrição: Usado para criar uma tabela em um banco de dados
 
-Exemplo: CREATE TABLE contatos ( PersonID int, Nome varchar(100), número varchar(16), email varchar(100) );
+Sintaxe: 
 
-DROP TABLE
-Sintaxe: DROP TABLE table_name;
-Exemplo: DROP TABLE contatos;
-INSERT INTO
-Sintaxe: INSERT INTO Customers (CustomerName, City, Country) VALUES ('Cardinal', 'Stavanger', 'Norway');
-Exemplo: INSERT INTO contatos (nome, telefone, email) VALUES ('Gerson Com Gê', '11 94594-5478', 'Gersondelas@gmail');
-SELECT FROM
-Sintaxe: SELECT * FROM table_name;
-Exemplo: SELECT * FROM contatos;
-SELECT ORDER BY
-Sintaxe: SELECT column1, column2, ... FROM table_name ORDER BY column1, column2, ... ASC|DESC;
+`CREATE TABLE Persons ( PersonID int, LastName varchar(255), FirstName varchar(255), Address varchar(255), City varchar(255) );`
 
-Exemplo: SELECT nome, telefone, ... FROM contatos ORDER BY nome, telefone, ... ASC|DESC;
+Exemplo: 
+
+`CREATE TABLE contatos ( PersonID int, Nome varchar(100), número varchar(16), email varchar(100) );`
+
+## DROP TABLE
+
+Descrição: usado para excluir uma tabela em um banco de dados
+
+Sintaxe: 
+
+`DROP TABLE table_name;`
+
+Exemplo: 
+
+`DROP TABLE contatos;`
+
+## INSERT INTO
+
+Descrição: O comando adiciona dados em uma tabela
+
+Sintaxe: 
+
+`INSERT INTO Customers (CustomerName, City, Country) VALUES ('Cardinal', 'Stavanger', 'Norway');`
+
+Exemplo: 
+
+`INSERT INTO contatos (nome, telefone, email) VALUES ('Gerson Com Gê', '11 94594-5478', 'Gersondelas@gmail');`
+
+## SELECT FROM
+
+Descrição: comando usado para exibir (fazer uma consulta) aos registros de uma tabela
+
+Sintaxe: 
+
+`SELECT * FROM table_name;`
+
+Exemplo: 
+
+`SELECT * FROM contatos;`
+
+## SELECT ORDER BY
+
+Descrição: O comando ORDER BY serve para organizar os dados de uma consulta feita com o comando SELECT
+
+Sintaxe: 
+
+`SELECT column1, column2, ... FROM table_name ORDER BY column1, column2, ... ASC|DESC;`
+
+Exemplo: 
+
+`SELECT nome, telefone, ... FROM contatos ORDER BY nome, telefone, ... ASC|DESC;`
 
 
